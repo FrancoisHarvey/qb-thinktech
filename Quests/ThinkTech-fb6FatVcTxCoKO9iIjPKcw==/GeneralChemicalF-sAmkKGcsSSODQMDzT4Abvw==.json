@@ -1,0 +1,55 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 5737624150225340222,
+      "questIDLow:4": -8474754325925014347
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "desc:8": "[quest]General Chemical Factory[/quest]\n\nWhat are you getting if you combine a Mega LCR with a Chem Plant ? The General Chemical Factory, this machine can do the recipes of both and unlock some new line. \n\nIn LCR mode, you have a perfect overclocking, 8x parallel per coil level, and speed bonus. See that as a mid game alternative to the Twist Space Chemical Reactor. \n\nIn Chemical Plant mode, it can operate recipes unaffected by machine tier requirements and without consuming catalysts, each coil tier provides 10% speed bonus and 8 parallel!\nRocket Fuel ? Nitro Benzene ? Living Soldering ? Think of all possibility of using lossless overclocking and TecTech energy hatch to run at full speed !\n\nBut the General Chemical Factory come also with new recipe line \n\n- Salt Water processing\n- selenium processing\n- Unknow Crystal and sludge\n- Stemcell using protein\n- Faster Ammonia",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 27002,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.blockmachines"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "General Chemical Factory",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": -5761893754807236317,
+  "questIDLow:4": -8988972704988128321,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 27002,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "preRequisites:9": {},
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "desc:8": "[quest]ThinkTech[/quest]\n\nThinktech is a third-party mod that introduces new production lines using innovative multiblocks. It complements Twist Space by adding more diversity during the HV to LuV tiers. These new lines reduce dependency on combs for resources like Indium, Noble Gases, and iTNT, which are often used instead of mass-producing machines.\n\n§4New Multiblocks§r\n\n- §1Kiln§r: A furnace-type multiblock available from the Bronze Age to craft bricks.\n- §1Implosion Generator§r: A generator that uses explosive fluids to produce energy.\n- §1General Chemical Factory§r: A hybrid multiblock combining an LCR and a Chemical Plant, capable of running both existing and new recipes.\n- §1Czochralski Single Crystal Furnace§r: A specialized multiblock for producing Boules.\n- §1Noble Gas Enrichment System§r: An alternative to bees and liquid air for obtaining noble gases.\n\n§4New Production Lines§r\n\n- iTNT Recipes: A new chain of complex chemical recipes for explosive fluids such as 2,4,6-Trinitrotoluene, PETN, HMX, and HNIW.\n- Indium Extraction: A new process that can be integrated into the platinum line.\n- Stem Cell Line: Uses protein and nutrients to produce stem cells.\n- New Burnable Materials: Additional fuel sources for energy generation.\n  Briquette - LV ( assembler recipe) \n  Methane clathrate - MV (Small line from natural gas, steam and water)\n\nYou can find more information [url]https://github.com/Ol925/ThinkTech [/url]\n",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "thinktech:superOreo"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "ThinkTech",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 5737624150225340222,
+  "questIDLow:4": -8474754325925014347,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    }
+  }
+}

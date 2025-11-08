@@ -1,0 +1,19 @@
+{
+  "properties:10": {
+    "betterquesting:10": {
+      "bg_image:8": "",
+      "bg_size:3": 256,
+      "desc:8": "[quest]ThinkTech[/quest]\n\nThinktech is a third-party mod that introduces new production lines using innovative multiblocks. It complements Twist Space by adding more diversity during the HV to LuV tiers. These new lines reduce dependency on combs for resources like Indium, Noble Gases, and iTNT, which are often used instead of mass-producing machines.\n\n[note]This quest book is \"best effort\" as thinktech can change and some recipes may be added later. [/note]\n\nThanks\n",
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "thinktech:superOreo"
+      },
+      "name:8": "ThinkTech",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questLineIDHigh:4": 9060826194208640784,
+  "questLineIDLow:4": -6329546071509579149
+}

@@ -1,0 +1,84 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 5737624150225340222,
+      "questIDLow:4": -8474754325925014347
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "desc:8": "[quest]Noble Gas Enrichment System[/quest]\n\nThe latest molecular screen technology filters and separates gases from the air with maximum efficiency, The Noble Gas Enrichment System, is an alternative way to get Noble Gas, Nether Semi fluid and Oganesson\n\nYou have three tier for Noble Gas,  T1 - IV, T2 - ZPM, T3 - UHV\n\nPer §o90 seconds§r you will have (gaz, T1, T2, T3)\n§6Argon§r:  32000, 64000, 256000\n§6Neon§r:   16000, 32000, 128000\n§6Helium§r:  8000, 16000,  64000\n§6Krypton§r: 4000,  8000,  32000\n§6Xenon§r:   2000, 16000,  64000\n\nLater you can use this multi to get §cNether Semi Fluid§r (using in the new netherite line) and finally, a way to get §l§r§cOganesson§r without using the replication.\n\n[note]This multi isn\u0027t the more balanced of thinktech, but as liquid air centrifuge, gas combs from bees, and planetary syphon are very spannable, it\u0027s a way to keep those EBF and void miner running with simpler setup and lower TPS.[/note]\n",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 27004,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.blockmachines"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Noble Gas Enrichment System",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 4405711876146678401,
+  "questIDLow:4": -6622274871329658317,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 27004,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "thinktech:controllerTier1"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "thinktech:controllerTier2"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "thinktech:controllerTier3"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
+    }
+  }
+}

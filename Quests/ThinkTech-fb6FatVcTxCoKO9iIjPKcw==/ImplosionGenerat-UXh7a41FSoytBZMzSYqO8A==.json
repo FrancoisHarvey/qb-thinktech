@@ -1,0 +1,55 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 5737624150225340222,
+      "questIDLow:4": -8474754325925014347
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "desc:8": "[quest]Implosion Generator[/quest]\n\nA mix between the rocket fuel generator and the combustion generator. Feed explosives fluids to release chemical energy, no oxygen required. You need to increase the reinforced stone tier to the one needed \n\n- Trinitrotoluene produce 8192 eu for 7.5 seconds, need Bronze Plated Reinforced Stone and can give you 16 AMP of HV Power\n\n- PETN produce 32768 eu for 4 seconds, need Steel Plated Reinforced Stone and can give you 16 AMP of EV Power\n\n- nitroglycerin produce 131072 eu for 4 seconds, need Titanium Plated Reinforced Stone and can give you 16 AMP of IV Power\n\n- HMX produce 524288 for 5 seconds, need Tungstensteel Plated Reinforced Stone and can give you 16 AMP of LuV Power\n\n- HNIW produce 2097152 for 5 seconds, need Naquadah Plated Reinforced Stone and can give you 16 AMP of ZPM Power\n\nThe power returned increase of 25% per coils level.\n\nYou can use §3TechTech Hi-Amps Dynamo Hatch§r or multiple Dynamo Hatch\n\n[note]You can convert all these fluids to iTNT using new recipes using new thin sheets (PE, PTFE) and Lead Azide dust.[/note]\n",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 27000,
+        "OreDict:8": "",
+        "id:8": "gregtech:gt.blockmachines"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Implosion Generator",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 5870577816139287180,
+  "questIDLow:4": -5979211081778032912,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 27000,
+          "OreDict:8": "",
+          "id:8": "gregtech:gt.blockmachines"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}
